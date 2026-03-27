@@ -209,7 +209,7 @@
     "undici": "^7.3.0",
     "win-ca": "^3.5.1",
     "winreg": "^1.2.5",
-    "yaml": "^2.7.0"
+    "yaml": "^2.8.3"
   },
   "pnpm": {
     "overrides": {

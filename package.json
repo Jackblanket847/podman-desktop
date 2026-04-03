@@ -145,7 +145,7 @@
     "@vitest/eslint-plugin": "^1.1.25",
     "cross-env": "7.0.3",
     "dts-for-context-bridge": "0.7.1",
-    "electron": "34.0.1",
+    "electron": "39.8.4",
     "electron-builder": "25.1",
     "electron-builder-notarize": "^1.5.2",
     "eslint": "^9.19.0",
@@ -203,13 +203,13 @@
     "semver": "^7.6.3",
     "stream-json": "^1.9.1",
     "sudo-prompt": "^9.2.1",
-    "tar": "^7.4.3",
+    "tar": "^7.5.11",
     "tar-fs": "^3.0.8",
     "tar-stream": "^3.1.7",
-    "undici": "^7.3.0",
+    "undici": "^7.24.0",
     "win-ca": "^3.5.1",
     "winreg": "^1.2.5",
-    "yaml": "^2.7.0"
+    "yaml": "^2.8.3"
   },
   "pnpm": {
     "overrides": {
